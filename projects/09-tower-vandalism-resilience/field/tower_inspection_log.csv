@@ -1,0 +1,2 @@
+date,time,patrol_team,line,tower_no,gps_lat,gps_lon,component,defect,members_missing_count,severity,action_taken,exclusion_zone_set,control_centre_informed,photo_ref,reported_to_police,ob_number,next_action_due
+2027-01-10,09:40,Team A,Example 132kV line,T026,,,Primary bracing panel 1-2,Missing members,4,A,Area cordoned; temporary guys requested,Y,Y,IMG_0412,Y,,2027-01-10
