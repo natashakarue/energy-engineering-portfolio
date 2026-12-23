@@ -1,0 +1,6 @@
+equipment_type,units,failures,repair_hours,total_downtime_hours,MTBF_hours,MTTR_hours,availability_pct
+Air Conditioning Unit,4,33,228.4,350.5,1051.2,6.9,99.0
+Ground Power Unit,6,57,333.6,520.5,913.0,5.9,99.0
+Belt Loader,10,103,379.9,680.6,843.9,3.7,99.2
+Pushback Tug,5,29,211.2,365.0,1497.8,7.3,99.2
+Tow Tractor,8,38,169.4,402.2,1833.6,4.5,99.4

@@ -1,0 +1,7 @@
+fault_category,failures,downtime_hours,cumulative_pct
+Electrical,71,334.8,25.3
+Hydraulic,61,330.3,50.3
+Engine,48,231.5,67.8
+Tyres and brakes,32,182.9,81.6
+Body and structure,35,180.1,95.2
+Controls and sensors,13,62.9,100.0
