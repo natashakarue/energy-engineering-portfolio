@@ -44,7 +44,7 @@ flowchart LR
     end
     P04 -. "sensor power" .-> P09
     P04 -. "rooftop solar" .-> P07
-    style P09 fill:#dbeafe,stroke:#257de0
+    style P09 fill:#dbeafe,stroke:#257de0,color:#191919
 ```
 
 Projects 04, 05 and 06 belong together. One 100 kWp rooftop system is sized in Python, simulated in PVsyst and drawn in AutoCAD.
