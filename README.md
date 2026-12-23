@@ -4,7 +4,7 @@ Electrical and Electronic Engineering graduate (Dedan Kimathi University of Tech
 
 This repository holds my engineering work: finished projects, tools I've built, and the solar PV and design projects I'm working on now (PVsyst, AutoCAD, Python).
 
-[LinkedIn](https://www.linkedin.com/in/natasha-karue-295451381)
+[LinkedIn](https://www.linkedin.com/in/natasha-karue)
 
 ## Featured: tower vandalism on Kenya's grid
 
@@ -69,4 +69,4 @@ ROADMAP.md    what I am learning next and the projects that go with it
 
 ## Contact
 
-Get in touch through [LinkedIn](https://www.linkedin.com/in/natasha-karue-295451381).
+Get in touch through [LinkedIn](https://www.linkedin.com/in/natasha-karue).
