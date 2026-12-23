@@ -14,6 +14,7 @@ A short Python tool for a first-pass design of a grid-tied rooftop solar system.
 
 ```bash
 python pv_sizing.py
+python plot_string_window.py   # string voltage chart
 python -m pytest        # 5 checks: voltage limit, whole strings, P90 < P50, roof limit, bad inverter match
 ```
 
@@ -29,6 +30,8 @@ Inputs: 240,000 kWh/year demand, 65% used in daytime, 1,000 m² roof, 550 W modu
 | Inverters | 2 × 50 kW |
 | Energy P50 / P90 | 161,122 / 148,233 kWh per year |
 | Demand covered (P90) | 61.8% |
+
+![String window](string_window.png)
 
 ## What I checked and what's still open
 
