@@ -9,4 +9,4 @@ I'm an Electrical and Electronic Engineering graduate from Dedan Kimathi Univers
 
 **Main portfolio:** [energy-engineering-portfolio](https://github.com/natashakarue/energy-engineering-portfolio)
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/natasha-karue-295451381)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/natasha-karue)
