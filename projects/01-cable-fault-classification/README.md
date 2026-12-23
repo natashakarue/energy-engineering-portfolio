@@ -1,6 +1,6 @@
 # Fault detection and classification in underground transmission cables
 
-Final-year project, BSc Electrical and Electronic Engineering, Dedan Kimathi University of Technology (report submitted February 2026). Team of three.
+Final-year project, BSc Electrical and Electronic Engineering, Dedan Kimathi University of Technology (report submitted February 2026). Team of three: Natasha Karue, Irene Mbithi and Doreen Kinyua.
 
 **Tools:** MATLAB, Simulink (Simscape Electrical), signal processing (FFT), machine learning (Random Forest).
 
