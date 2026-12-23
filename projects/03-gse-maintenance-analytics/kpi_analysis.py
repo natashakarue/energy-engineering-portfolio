@@ -49,14 +49,16 @@ def fault_pareto(df: pd.DataFrame) -> pd.DataFrame:
 
 def plot_pareto(p: pd.DataFrame, path: Path) -> None:
     fig, ax = plt.subplots(figsize=(8, 4.5))
-    ax.bar(p.index, p.downtime_hours, color="#2f6f9f")
+    colours = ["#f47230" if c <= 51 else "#257de0" for c in p.cumulative_pct]
+    ax.bar(p.index, p.downtime_hours, color=colours, edgecolor="white", linewidth=2)
+    for x, (h, c) in enumerate(zip(p.downtime_hours, p.cumulative_pct)):
+        ax.text(x, h + 5, f"{h:.0f} h\n(cum. {c:.0f}%)", ha="center", fontsize=8, color="#666666")
     ax.set_ylabel("Corrective downtime (hours)")
-    ax.tick_params(axis="x", rotation=25)
-    ax2 = ax.twinx()
-    ax2.plot(p.index, p.cumulative_pct, color="#d9822b", marker="o")
-    ax2.set_ylim(0, 105)
-    ax2.set_ylabel("Cumulative share (%)")
-    ax.set_title("Where corrective downtime comes from")
+    ax.set_ylim(0, p.downtime_hours.max() * 1.25)
+    ax.tick_params(axis="x", rotation=20)
+    for s_ in ("top", "right"):
+        ax.spines[s_].set_visible(False)
+    ax.set_title("Electrical and hydraulic faults cause half the downtime (synthetic data)", loc="left")
     fig.tight_layout()
     fig.savefig(path, dpi=150)
     plt.close(fig)
@@ -68,7 +70,7 @@ def plot_monthly(df: pd.DataFrame, path: Path) -> None:
     m = d.pivot_table(index="month", columns="work_type", values="work_order",
                       aggfunc="count").fillna(0)
     fig, ax = plt.subplots(figsize=(8, 4.5))
-    for col, colour in (("Preventive", "#2f6f9f"), ("Corrective", "#d9822b")):
+    for col, colour in (("Preventive", "#257de0"), ("Corrective", "#f47230")):
         if col in m:
             ax.plot(m.index, m[col], marker="o", label=col, color=colour)
     ax.set_ylabel("Work orders")
