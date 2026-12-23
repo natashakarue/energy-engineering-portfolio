@@ -1,0 +1,663 @@
+work_order,unit_id,equipment_type,work_type,due_date,completed_date,fault_category,downtime_hours
+WO-00001,BEL-02,Belt Loader,Corrective,,2026-01-01,Electrical,1.8
+WO-00002,BEL-02,Belt Loader,Corrective,,2026-01-01,Engine,1.6
+WO-00003,GRO-05,Ground Power Unit,Corrective,,2026-01-02,Body and structure,3.6
+WO-00004,BEL-04,Belt Loader,Corrective,,2026-01-03,Engine,5.5
+WO-00005,BEL-06,Belt Loader,Preventive,2026-01-03,2026-01-03,Scheduled service,2.8
+WO-00006,AIR-02,Air Conditioning Unit,Preventive,2026-01-03,2026-01-03,Scheduled service,2.4
+WO-00007,PUS-03,Pushback Tug,Corrective,,2026-01-03,Hydraulic,9.5
+WO-00008,GRO-01,Ground Power Unit,Preventive,2026-01-03,2026-01-03,Scheduled service,2.9
+WO-00009,PUS-04,Pushback Tug,Preventive,2026-01-04,2026-01-04,Scheduled service,2.6
+WO-00010,PUS-05,Pushback Tug,Preventive,2026-01-05,2026-01-05,Scheduled service,2.6
+WO-00011,AIR-01,Air Conditioning Unit,Preventive,2026-01-05,2026-01-05,Scheduled service,2.1
+WO-00012,GRO-04,Ground Power Unit,Corrective,,2026-01-05,Tyres and brakes,5.5
+WO-00013,PUS-02,Pushback Tug,Preventive,2026-01-06,2026-01-06,Scheduled service,2.4
+WO-00014,GRO-02,Ground Power Unit,Corrective,,2026-01-09,Tyres and brakes,7.0
+WO-00015,PUS-03,Pushback Tug,Preventive,2026-01-09,2026-01-09,Scheduled service,2.7
+WO-00016,GRO-01,Ground Power Unit,Corrective,,2026-01-09,Tyres and brakes,14.6
+WO-00017,BEL-07,Belt Loader,Preventive,2026-01-10,2026-01-10,Scheduled service,2.7
+WO-00018,AIR-04,Air Conditioning Unit,Corrective,,2026-01-10,Electrical,7.1
+WO-00019,BEL-07,Belt Loader,Corrective,,2026-01-10,Hydraulic,4.1
+WO-00020,BEL-04,Belt Loader,Preventive,2026-01-11,2026-01-11,Scheduled service,3.1
+WO-00021,AIR-04,Air Conditioning Unit,Preventive,2026-01-12,2026-01-12,Scheduled service,1.6
+WO-00022,GRO-05,Ground Power Unit,Preventive,2026-01-13,2026-01-13,Scheduled service,3.0
+WO-00023,BEL-02,Belt Loader,Corrective,,2026-01-13,Hydraulic,2.5
+WO-00024,AIR-01,Air Conditioning Unit,Corrective,,2026-01-13,Hydraulic,1.9
+WO-00025,BEL-05,Belt Loader,Preventive,2026-01-13,2026-01-13,Scheduled service,2.9
+WO-00026,BEL-08,Belt Loader,Preventive,2026-01-13,2026-01-13,Scheduled service,2.7
+WO-00027,BEL-01,Belt Loader,Corrective,,2026-01-14,Engine,5.5
+WO-00028,PUS-02,Pushback Tug,Corrective,,2026-01-14,Electrical,9.3
+WO-00029,TOW-07,Tow Tractor,Preventive,2026-01-14,2026-01-14,Scheduled service,2.2
+WO-00030,GRO-04,Ground Power Unit,Preventive,2026-01-15,2026-01-15,Scheduled service,2.0
+WO-00031,BEL-02,Belt Loader,Preventive,2026-01-15,2026-01-15,Scheduled service,2.9
+WO-00032,AIR-03,Air Conditioning Unit,Corrective,,2026-01-15,Tyres and brakes,15.2
+WO-00033,BEL-10,Belt Loader,Preventive,2026-01-16,2026-01-16,Scheduled service,2.6
+WO-00034,BEL-03,Belt Loader,Preventive,2026-01-16,2026-01-16,Scheduled service,3.0
+WO-00035,TOW-06,Tow Tractor,Preventive,2026-01-16,2026-01-16,Scheduled service,3.2
+WO-00036,AIR-02,Air Conditioning Unit,Corrective,,2026-01-17,Electrical,4.9
+WO-00037,GRO-02,Ground Power Unit,Preventive,2026-01-17,2026-01-17,Scheduled service,2.9
+WO-00038,GRO-03,Ground Power Unit,Preventive,2026-01-17,2026-01-17,Scheduled service,2.5
+WO-00039,TOW-04,Tow Tractor,Corrective,,2026-01-17,Hydraulic,7.0
+WO-00040,BEL-06,Belt Loader,Corrective,,2026-01-18,Engine,3.5
+WO-00041,TOW-08,Tow Tractor,Preventive,2026-01-19,2026-01-19,Scheduled service,1.6
+WO-00042,AIR-01,Air Conditioning Unit,Corrective,,2026-01-19,Hydraulic,4.0
+WO-00043,TOW-02,Tow Tractor,Preventive,2026-01-20,2026-01-20,Scheduled service,2.4
+WO-00044,AIR-03,Air Conditioning Unit,Corrective,,2026-01-20,Engine,23.3
+WO-00045,GRO-03,Ground Power Unit,Corrective,,2026-01-21,Hydraulic,5.7
+WO-00046,BEL-09,Belt Loader,Preventive,2026-01-23,2026-01-23,Scheduled service,1.8
+WO-00047,PUS-05,Pushback Tug,Corrective,,2026-01-23,Body and structure,12.3
+WO-00048,BEL-10,Belt Loader,Corrective,,2026-01-23,Body and structure,2.0
+WO-00049,AIR-01,Air Conditioning Unit,Corrective,,2026-01-24,Hydraulic,8.2
+WO-00050,GRO-02,Ground Power Unit,Corrective,,2026-01-24,Hydraulic,4.8
+WO-00051,BEL-01,Belt Loader,Corrective,,2026-01-25,Controls and sensors,3.0
+WO-00052,GRO-06,Ground Power Unit,Preventive,2026-01-25,2026-01-25,Scheduled service,2.7
+WO-00053,PUS-01,Pushback Tug,Preventive,2026-01-26,2026-01-26,Scheduled service,3.1
+WO-00054,PUS-04,Pushback Tug,Corrective,,2026-01-27,Hydraulic,3.2
+WO-00055,TOW-04,Tow Tractor,Preventive,2026-01-27,2026-01-27,Scheduled service,3.2
+WO-00056,BEL-01,Belt Loader,Preventive,2026-01-28,2026-01-28,Scheduled service,2.3
+WO-00057,GRO-05,Ground Power Unit,Corrective,,2026-01-29,Engine,2.9
+WO-00058,AIR-03,Air Conditioning Unit,Preventive,2026-01-29,2026-01-29,Scheduled service,1.9
+WO-00059,TOW-01,Tow Tractor,Preventive,2026-01-30,2026-01-30,Scheduled service,2.4
+WO-00060,PUS-03,Pushback Tug,Corrective,,2026-01-30,Engine,11.4
+WO-00061,TOW-05,Tow Tractor,Preventive,2026-01-17,2026-01-30,Scheduled service,2.5
+WO-00062,TOW-03,Tow Tractor,Preventive,2026-01-25,2026-01-30,Scheduled service,2.8
+WO-00063,BEL-04,Belt Loader,Corrective,,2026-01-31,Tyres and brakes,6.5
+WO-00064,AIR-01,Air Conditioning Unit,Corrective,,2026-01-31,Body and structure,3.6
+WO-00065,PUS-04,Pushback Tug,Corrective,,2026-01-31,Tyres and brakes,8.3
+WO-00066,TOW-07,Tow Tractor,Corrective,,2026-02-02,Body and structure,5.7
+WO-00067,BEL-06,Belt Loader,Preventive,2026-02-02,2026-02-02,Scheduled service,1.6
+WO-00068,GRO-01,Ground Power Unit,Preventive,2026-02-02,2026-02-02,Scheduled service,1.5
+WO-00069,AIR-02,Air Conditioning Unit,Preventive,2026-02-02,2026-02-02,Scheduled service,2.8
+WO-00070,PUS-04,Pushback Tug,Preventive,2026-02-03,2026-02-03,Scheduled service,3.2
+WO-00071,BEL-08,Belt Loader,Corrective,,2026-02-03,Engine,2.8
+WO-00072,PUS-05,Pushback Tug,Preventive,2026-02-04,2026-02-04,Scheduled service,2.0
+WO-00073,AIR-01,Air Conditioning Unit,Preventive,2026-02-04,2026-02-04,Scheduled service,3.6
+WO-00074,PUS-02,Pushback Tug,Preventive,2026-02-05,2026-02-05,Scheduled service,2.5
+WO-00075,TOW-06,Tow Tractor,Corrective,,2026-02-05,Body and structure,5.3
+WO-00076,PUS-02,Pushback Tug,Corrective,,2026-02-06,Tyres and brakes,10.3
+WO-00077,GRO-02,Ground Power Unit,Corrective,,2026-02-06,Electrical,2.6
+WO-00078,BEL-04,Belt Loader,Corrective,,2026-02-06,Body and structure,2.1
+WO-00079,BEL-02,Belt Loader,Corrective,,2026-02-07,Electrical,5.3
+WO-00080,BEL-09,Belt Loader,Corrective,,2026-02-08,Tyres and brakes,2.6
+WO-00081,PUS-03,Pushback Tug,Preventive,2026-02-08,2026-02-08,Scheduled service,2.7
+WO-00082,BEL-04,Belt Loader,Preventive,2026-02-10,2026-02-10,Scheduled service,2.4
+WO-00083,AIR-04,Air Conditioning Unit,Preventive,2026-02-11,2026-02-11,Scheduled service,2.3
+WO-00084,GRO-05,Ground Power Unit,Preventive,2026-02-12,2026-02-12,Scheduled service,2.5
+WO-00085,BEL-05,Belt Loader,Preventive,2026-02-12,2026-02-12,Scheduled service,2.3
+WO-00086,BEL-08,Belt Loader,Preventive,2026-02-12,2026-02-12,Scheduled service,2.5
+WO-00087,TOW-04,Tow Tractor,Corrective,,2026-02-13,Engine,3.3
+WO-00088,TOW-07,Tow Tractor,Preventive,2026-02-13,2026-02-13,Scheduled service,2.5
+WO-00089,BEL-08,Belt Loader,Corrective,,2026-02-13,Tyres and brakes,5.3
+WO-00090,AIR-02,Air Conditioning Unit,Corrective,,2026-02-14,Engine,9.2
+WO-00091,BEL-02,Belt Loader,Preventive,2026-02-14,2026-02-14,Scheduled service,2.3
+WO-00092,GRO-06,Ground Power Unit,Corrective,,2026-02-14,Hydraulic,4.4
+WO-00093,GRO-04,Ground Power Unit,Preventive,2026-02-14,2026-02-14,Scheduled service,3.6
+WO-00094,BEL-03,Belt Loader,Preventive,2026-02-15,2026-02-15,Scheduled service,2.8
+WO-00095,TOW-06,Tow Tractor,Preventive,2026-02-15,2026-02-15,Scheduled service,2.6
+WO-00096,GRO-02,Ground Power Unit,Preventive,2026-02-16,2026-02-16,Scheduled service,2.3
+WO-00097,TOW-05,Tow Tractor,Preventive,2026-02-16,2026-02-16,Scheduled service,2.1
+WO-00098,GRO-03,Ground Power Unit,Preventive,2026-02-16,2026-02-16,Scheduled service,2.4
+WO-00099,TOW-08,Tow Tractor,Preventive,2026-02-18,2026-02-18,Scheduled service,2.2
+WO-00100,TOW-02,Tow Tractor,Preventive,2026-02-19,2026-02-19,Scheduled service,2.7
+WO-00101,BEL-07,Belt Loader,Preventive,2026-02-09,2026-02-19,Scheduled service,1.7
+WO-00102,BEL-09,Belt Loader,Preventive,2026-02-22,2026-02-22,Scheduled service,2.8
+WO-00103,BEL-07,Belt Loader,Corrective,,2026-02-22,Electrical,4.2
+WO-00104,BEL-09,Belt Loader,Corrective,,2026-02-22,Body and structure,3.2
+WO-00105,BEL-10,Belt Loader,Corrective,,2026-02-22,Electrical,3.7
+WO-00106,BEL-05,Belt Loader,Corrective,,2026-02-23,Engine,2.4
+WO-00107,GRO-06,Ground Power Unit,Preventive,2026-02-24,2026-02-24,Scheduled service,3.9
+WO-00108,AIR-01,Air Conditioning Unit,Corrective,,2026-02-24,Hydraulic,10.1
+WO-00109,TOW-03,Tow Tractor,Preventive,2026-02-24,2026-02-24,Scheduled service,2.4
+WO-00110,GRO-03,Ground Power Unit,Corrective,,2026-02-24,Engine,3.7
+WO-00111,PUS-01,Pushback Tug,Preventive,2026-02-25,2026-02-25,Scheduled service,2.1
+WO-00112,TOW-01,Tow Tractor,Corrective,,2026-02-26,Engine,3.0
+WO-00113,TOW-04,Tow Tractor,Preventive,2026-02-26,2026-02-26,Scheduled service,1.8
+WO-00114,GRO-03,Ground Power Unit,Corrective,,2026-02-26,Body and structure,5.4
+WO-00115,BEL-01,Belt Loader,Preventive,2026-02-27,2026-02-27,Scheduled service,2.4
+WO-00116,AIR-03,Air Conditioning Unit,Preventive,2026-02-28,2026-02-28,Scheduled service,2.2
+WO-00117,BEL-10,Belt Loader,Preventive,2026-02-15,2026-02-28,Scheduled service,2.2
+WO-00118,TOW-01,Tow Tractor,Preventive,2026-03-01,2026-03-01,Scheduled service,2.9
+WO-00119,PUS-02,Pushback Tug,Corrective,,2026-03-02,Hydraulic,3.5
+WO-00120,BEL-06,Belt Loader,Preventive,2026-03-04,2026-03-04,Scheduled service,2.1
+WO-00121,TOW-08,Tow Tractor,Corrective,,2026-03-04,Engine,5.1
+WO-00122,AIR-02,Air Conditioning Unit,Preventive,2026-03-04,2026-03-04,Scheduled service,2.8
+WO-00123,BEL-02,Belt Loader,Corrective,,2026-03-04,Hydraulic,1.9
+WO-00124,BEL-10,Belt Loader,Corrective,,2026-03-05,Engine,2.0
+WO-00125,TOW-01,Tow Tractor,Corrective,,2026-03-05,Electrical,8.4
+WO-00126,AIR-01,Air Conditioning Unit,Preventive,2026-03-06,2026-03-06,Scheduled service,2.9
+WO-00127,BEL-04,Belt Loader,Corrective,,2026-03-06,Electrical,6.1
+WO-00128,GRO-01,Ground Power Unit,Corrective,,2026-03-06,Hydraulic,3.3
+WO-00129,PUS-05,Pushback Tug,Preventive,2026-03-06,2026-03-06,Scheduled service,3.1
+WO-00130,PUS-02,Pushback Tug,Preventive,2026-03-07,2026-03-07,Scheduled service,2.7
+WO-00131,GRO-05,Ground Power Unit,Corrective,,2026-03-08,Engine,3.8
+WO-00132,BEL-10,Belt Loader,Corrective,,2026-03-08,Electrical,1.5
+WO-00133,PUS-05,Pushback Tug,Corrective,,2026-03-08,Electrical,8.4
+WO-00134,PUS-03,Pushback Tug,Preventive,2026-03-10,2026-03-10,Scheduled service,2.5
+WO-00135,BEL-07,Belt Loader,Preventive,2026-03-11,2026-03-11,Scheduled service,2.9
+WO-00136,AIR-04,Air Conditioning Unit,Preventive,2026-03-13,2026-03-13,Scheduled service,1.9
+WO-00137,GRO-05,Ground Power Unit,Preventive,2026-03-14,2026-03-14,Scheduled service,2.7
+WO-00138,BEL-08,Belt Loader,Preventive,2026-03-14,2026-03-14,Scheduled service,2.2
+WO-00139,BEL-05,Belt Loader,Preventive,2026-03-14,2026-03-14,Scheduled service,2.5
+WO-00140,GRO-01,Ground Power Unit,Preventive,2026-03-04,2026-03-16,Scheduled service,2.6
+WO-00141,GRO-04,Ground Power Unit,Preventive,2026-03-16,2026-03-16,Scheduled service,2.9
+WO-00142,BEL-04,Belt Loader,Preventive,2026-03-12,2026-03-16,Scheduled service,2.6
+WO-00143,PUS-02,Pushback Tug,Corrective,,2026-03-17,Electrical,5.1
+WO-00144,TOW-06,Tow Tractor,Preventive,2026-03-17,2026-03-17,Scheduled service,2.3
+WO-00145,BEL-10,Belt Loader,Preventive,2026-03-17,2026-03-17,Scheduled service,2.6
+WO-00146,BEL-03,Belt Loader,Preventive,2026-03-17,2026-03-17,Scheduled service,2.1
+WO-00147,GRO-02,Ground Power Unit,Preventive,2026-03-18,2026-03-18,Scheduled service,2.4
+WO-00148,GRO-03,Ground Power Unit,Preventive,2026-03-18,2026-03-18,Scheduled service,2.6
+WO-00149,GRO-06,Ground Power Unit,Corrective,,2026-03-18,Electrical,4.2
+WO-00150,PUS-04,Pushback Tug,Preventive,2026-03-05,2026-03-18,Scheduled service,1.6
+WO-00151,TOW-05,Tow Tractor,Preventive,2026-03-18,2026-03-18,Scheduled service,2.1
+WO-00152,BEL-08,Belt Loader,Corrective,,2026-03-19,Electrical,1.8
+WO-00153,BEL-04,Belt Loader,Corrective,,2026-03-20,Electrical,7.8
+WO-00154,TOW-08,Tow Tractor,Preventive,2026-03-20,2026-03-20,Scheduled service,2.2
+WO-00155,AIR-03,Air Conditioning Unit,Corrective,,2026-03-20,Hydraulic,7.4
+WO-00156,AIR-03,Air Conditioning Unit,Corrective,,2026-03-20,Engine,3.6
+WO-00157,TOW-02,Tow Tractor,Corrective,,2026-03-22,Electrical,1.8
+WO-00158,BEL-06,Belt Loader,Corrective,,2026-03-22,Hydraulic,3.8
+WO-00159,BEL-01,Belt Loader,Corrective,,2026-03-23,Electrical,2.9
+WO-00160,AIR-04,Air Conditioning Unit,Corrective,,2026-03-23,Controls and sensors,12.6
+WO-00161,BEL-09,Belt Loader,Preventive,2026-03-24,2026-03-24,Scheduled service,2.2
+WO-00162,GRO-03,Ground Power Unit,Corrective,,2026-03-24,Engine,2.2
+WO-00163,AIR-04,Air Conditioning Unit,Corrective,,2026-03-24,Electrical,2.4
+WO-00164,TOW-07,Tow Tractor,Preventive,2026-03-15,2026-03-25,Scheduled service,2.1
+WO-00165,GRO-06,Ground Power Unit,Preventive,2026-03-26,2026-03-26,Scheduled service,3.3
+WO-00166,TOW-03,Tow Tractor,Preventive,2026-03-26,2026-03-26,Scheduled service,1.5
+WO-00167,BEL-05,Belt Loader,Corrective,,2026-03-26,Electrical,5.1
+WO-00168,PUS-01,Pushback Tug,Preventive,2026-03-27,2026-03-27,Scheduled service,3.0
+WO-00169,GRO-01,Ground Power Unit,Corrective,,2026-03-27,Electrical,4.7
+WO-00170,TOW-02,Tow Tractor,Preventive,2026-03-21,2026-03-27,Scheduled service,2.0
+WO-00171,BEL-02,Belt Loader,Preventive,2026-03-16,2026-03-28,Scheduled service,2.4
+WO-00172,TOW-07,Tow Tractor,Corrective,,2026-03-28,Hydraulic,2.6
+WO-00173,TOW-04,Tow Tractor,Preventive,2026-03-28,2026-03-28,Scheduled service,2.3
+WO-00174,BEL-04,Belt Loader,Corrective,,2026-03-28,Tyres and brakes,2.9
+WO-00175,BEL-01,Belt Loader,Preventive,2026-03-29,2026-03-29,Scheduled service,2.8
+WO-00176,AIR-03,Air Conditioning Unit,Preventive,2026-03-30,2026-03-30,Scheduled service,2.8
+WO-00177,GRO-05,Ground Power Unit,Corrective,,2026-03-30,Hydraulic,4.8
+WO-00178,TOW-01,Tow Tractor,Preventive,2026-03-31,2026-03-31,Scheduled service,2.9
+WO-00179,TOW-03,Tow Tractor,Corrective,,2026-03-31,Tyres and brakes,9.5
+WO-00180,BEL-02,Belt Loader,Corrective,,2026-04-02,Hydraulic,4.4
+WO-00181,BEL-07,Belt Loader,Corrective,,2026-04-02,Engine,3.6
+WO-00182,PUS-02,Pushback Tug,Corrective,,2026-04-02,Engine,4.1
+WO-00183,GRO-01,Ground Power Unit,Preventive,2026-04-03,2026-04-03,Scheduled service,2.5
+WO-00184,AIR-02,Air Conditioning Unit,Preventive,2026-04-03,2026-04-03,Scheduled service,3.2
+WO-00185,PUS-04,Pushback Tug,Preventive,2026-04-04,2026-04-04,Scheduled service,2.8
+WO-00186,BEL-02,Belt Loader,Corrective,,2026-04-04,Hydraulic,3.8
+WO-00187,AIR-01,Air Conditioning Unit,Preventive,2026-04-05,2026-04-05,Scheduled service,2.4
+WO-00188,PUS-05,Pushback Tug,Preventive,2026-04-05,2026-04-05,Scheduled service,1.8
+WO-00189,GRO-06,Ground Power Unit,Corrective,,2026-04-06,Hydraulic,11.9
+WO-00190,BEL-06,Belt Loader,Preventive,2026-04-03,2026-04-06,Scheduled service,2.4
+WO-00191,PUS-02,Pushback Tug,Preventive,2026-04-06,2026-04-06,Scheduled service,2.1
+WO-00192,BEL-01,Belt Loader,Corrective,,2026-04-07,Hydraulic,3.8
+WO-00193,BEL-10,Belt Loader,Corrective,,2026-04-08,Engine,4.1
+WO-00194,PUS-03,Pushback Tug,Preventive,2026-04-09,2026-04-09,Scheduled service,2.6
+WO-00195,BEL-03,Belt Loader,Corrective,,2026-04-09,Tyres and brakes,5.9
+WO-00196,BEL-02,Belt Loader,Corrective,,2026-04-10,Electrical,2.7
+WO-00197,BEL-07,Belt Loader,Preventive,2026-04-10,2026-04-10,Scheduled service,2.8
+WO-00198,TOW-02,Tow Tractor,Corrective,,2026-04-11,Hydraulic,5.2
+WO-00199,BEL-04,Belt Loader,Preventive,2026-04-11,2026-04-11,Scheduled service,2.2
+WO-00200,BEL-05,Belt Loader,Corrective,,2026-04-11,Tyres and brakes,3.8
+WO-00201,GRO-01,Ground Power Unit,Corrective,,2026-04-11,Electrical,6.9
+WO-00202,AIR-04,Air Conditioning Unit,Preventive,2026-04-12,2026-04-12,Scheduled service,3.1
+WO-00203,BEL-05,Belt Loader,Preventive,2026-04-13,2026-04-13,Scheduled service,2.0
+WO-00204,GRO-05,Ground Power Unit,Preventive,2026-04-13,2026-04-13,Scheduled service,2.3
+WO-00205,TOW-07,Tow Tractor,Preventive,2026-04-14,2026-04-14,Scheduled service,2.9
+WO-00206,GRO-04,Ground Power Unit,Preventive,2026-04-15,2026-04-15,Scheduled service,3.0
+WO-00207,BEL-02,Belt Loader,Preventive,2026-04-15,2026-04-15,Scheduled service,1.4
+WO-00208,PUS-04,Pushback Tug,Corrective,,2026-04-16,Body and structure,3.7
+WO-00209,TOW-06,Tow Tractor,Preventive,2026-04-16,2026-04-16,Scheduled service,2.3
+WO-00210,BEL-10,Belt Loader,Preventive,2026-04-16,2026-04-16,Scheduled service,3.2
+WO-00211,BEL-03,Belt Loader,Preventive,2026-04-16,2026-04-16,Scheduled service,2.4
+WO-00212,PUS-02,Pushback Tug,Corrective,,2026-04-17,Hydraulic,8.2
+WO-00213,PUS-04,Pushback Tug,Corrective,,2026-04-17,Engine,2.3
+WO-00214,GRO-02,Ground Power Unit,Preventive,2026-04-17,2026-04-17,Scheduled service,1.9
+WO-00215,GRO-03,Ground Power Unit,Preventive,2026-04-17,2026-04-17,Scheduled service,3.2
+WO-00216,TOW-05,Tow Tractor,Preventive,2026-04-17,2026-04-17,Scheduled service,2.8
+WO-00217,PUS-04,Pushback Tug,Corrective,,2026-04-19,Electrical,6.5
+WO-00218,TOW-08,Tow Tractor,Preventive,2026-04-19,2026-04-19,Scheduled service,2.8
+WO-00219,GRO-06,Ground Power Unit,Corrective,,2026-04-19,Hydraulic,4.2
+WO-00220,TOW-02,Tow Tractor,Preventive,2026-04-20,2026-04-20,Scheduled service,3.2
+WO-00221,BEL-07,Belt Loader,Corrective,,2026-04-22,Electrical,2.3
+WO-00222,BEL-09,Belt Loader,Preventive,2026-04-23,2026-04-23,Scheduled service,2.9
+WO-00223,GRO-04,Ground Power Unit,Corrective,,2026-04-24,Electrical,11.4
+WO-00224,TOW-03,Tow Tractor,Preventive,2026-04-25,2026-04-25,Scheduled service,1.8
+WO-00225,GRO-06,Ground Power Unit,Preventive,2026-04-25,2026-04-25,Scheduled service,2.1
+WO-00226,BEL-08,Belt Loader,Preventive,2026-04-13,2026-04-26,Scheduled service,2.0
+WO-00227,TOW-03,Tow Tractor,Corrective,,2026-04-28,Electrical,2.4
+WO-00228,AIR-01,Air Conditioning Unit,Corrective,,2026-04-28,Controls and sensors,2.4
+WO-00229,BEL-01,Belt Loader,Preventive,2026-04-28,2026-04-28,Scheduled service,1.8
+WO-00230,AIR-03,Air Conditioning Unit,Preventive,2026-04-29,2026-04-29,Scheduled service,2.4
+WO-00231,PUS-04,Pushback Tug,Corrective,,2026-04-30,Electrical,6.6
+WO-00232,BEL-06,Belt Loader,Corrective,,2026-04-30,Hydraulic,2.1
+WO-00233,AIR-03,Air Conditioning Unit,Corrective,,2026-05-02,Electrical,4.2
+WO-00234,BEL-10,Belt Loader,Corrective,,2026-05-03,Hydraulic,5.0
+WO-00235,BEL-06,Belt Loader,Preventive,2026-05-03,2026-05-03,Scheduled service,2.4
+WO-00236,GRO-01,Ground Power Unit,Preventive,2026-05-03,2026-05-03,Scheduled service,2.9
+WO-00237,AIR-02,Air Conditioning Unit,Preventive,2026-05-03,2026-05-03,Scheduled service,2.7
+WO-00238,PUS-04,Pushback Tug,Preventive,2026-05-04,2026-05-04,Scheduled service,1.7
+WO-00239,PUS-05,Pushback Tug,Preventive,2026-05-05,2026-05-05,Scheduled service,3.2
+WO-00240,TOW-05,Tow Tractor,Corrective,,2026-05-05,Controls and sensors,5.0
+WO-00241,TOW-04,Tow Tractor,Preventive,2026-04-27,2026-05-06,Scheduled service,2.7
+WO-00242,PUS-01,Pushback Tug,Preventive,2026-04-26,2026-05-06,Scheduled service,2.5
+WO-00243,TOW-03,Tow Tractor,Corrective,,2026-05-06,Body and structure,1.6
+WO-00244,PUS-02,Pushback Tug,Preventive,2026-05-06,2026-05-06,Scheduled service,2.7
+WO-00245,BEL-06,Belt Loader,Corrective,,2026-05-06,Tyres and brakes,9.2
+WO-00246,TOW-06,Tow Tractor,Corrective,,2026-05-07,Body and structure,3.8
+WO-00247,PUS-03,Pushback Tug,Preventive,2026-05-09,2026-05-09,Scheduled service,2.8
+WO-00248,BEL-07,Belt Loader,Preventive,2026-05-10,2026-05-10,Scheduled service,2.7
+WO-00249,TOW-01,Tow Tractor,Preventive,2026-04-30,2026-05-11,Scheduled service,1.9
+WO-00250,BEL-04,Belt Loader,Corrective,,2026-05-11,Hydraulic,14.7
+WO-00251,BEL-04,Belt Loader,Preventive,2026-05-11,2026-05-11,Scheduled service,2.2
+WO-00252,AIR-04,Air Conditioning Unit,Preventive,2026-05-12,2026-05-12,Scheduled service,1.7
+WO-00253,BEL-08,Belt Loader,Preventive,2026-05-13,2026-05-13,Scheduled service,2.8
+WO-00254,GRO-05,Ground Power Unit,Preventive,2026-05-13,2026-05-13,Scheduled service,2.8
+WO-00255,TOW-07,Tow Tractor,Preventive,2026-05-14,2026-05-14,Scheduled service,2.2
+WO-00256,AIR-03,Air Conditioning Unit,Corrective,,2026-05-15,Body and structure,5.3
+WO-00257,BEL-02,Belt Loader,Preventive,2026-05-15,2026-05-15,Scheduled service,2.1
+WO-00258,GRO-06,Ground Power Unit,Corrective,,2026-05-15,Tyres and brakes,4.2
+WO-00259,GRO-04,Ground Power Unit,Preventive,2026-05-15,2026-05-15,Scheduled service,2.4
+WO-00260,AIR-01,Air Conditioning Unit,Preventive,2026-05-05,2026-05-16,Scheduled service,1.8
+WO-00261,BEL-03,Belt Loader,Preventive,2026-05-16,2026-05-16,Scheduled service,3.5
+WO-00262,TOW-04,Tow Tractor,Corrective,,2026-05-16,Engine,5.5
+WO-00263,BEL-05,Belt Loader,Corrective,,2026-05-16,Hydraulic,3.2
+WO-00264,TOW-06,Tow Tractor,Preventive,2026-05-16,2026-05-16,Scheduled service,1.7
+WO-00265,BEL-10,Belt Loader,Preventive,2026-05-16,2026-05-16,Scheduled service,1.8
+WO-00266,TOW-05,Tow Tractor,Preventive,2026-05-17,2026-05-17,Scheduled service,3.0
+WO-00267,GRO-02,Ground Power Unit,Preventive,2026-05-17,2026-05-17,Scheduled service,2.7
+WO-00268,GRO-03,Ground Power Unit,Preventive,2026-05-17,2026-05-17,Scheduled service,2.7
+WO-00269,BEL-04,Belt Loader,Corrective,,2026-05-18,Hydraulic,4.9
+WO-00270,BEL-05,Belt Loader,Preventive,2026-05-13,2026-05-18,Scheduled service,1.6
+WO-00271,AIR-01,Air Conditioning Unit,Corrective,,2026-05-18,Hydraulic,9.7
+WO-00272,TOW-08,Tow Tractor,Preventive,2026-05-19,2026-05-19,Scheduled service,2.7
+WO-00273,GRO-02,Ground Power Unit,Corrective,,2026-05-19,Body and structure,3.2
+WO-00274,TOW-02,Tow Tractor,Preventive,2026-05-20,2026-05-20,Scheduled service,2.1
+WO-00275,BEL-09,Belt Loader,Preventive,2026-05-23,2026-05-23,Scheduled service,2.2
+WO-00276,BEL-06,Belt Loader,Corrective,,2026-05-24,Tyres and brakes,6.7
+WO-00277,TOW-03,Tow Tractor,Preventive,2026-05-25,2026-05-25,Scheduled service,2.2
+WO-00278,GRO-06,Ground Power Unit,Preventive,2026-05-25,2026-05-25,Scheduled service,2.6
+WO-00279,PUS-01,Pushback Tug,Corrective,,2026-05-26,Hydraulic,5.0
+WO-00280,PUS-01,Pushback Tug,Preventive,2026-05-26,2026-05-26,Scheduled service,2.4
+WO-00281,TOW-03,Tow Tractor,Corrective,,2026-05-27,Electrical,3.1
+WO-00282,TOW-04,Tow Tractor,Preventive,2026-05-27,2026-05-27,Scheduled service,2.7
+WO-00283,BEL-01,Belt Loader,Preventive,2026-05-28,2026-05-28,Scheduled service,3.5
+WO-00284,AIR-03,Air Conditioning Unit,Preventive,2026-05-29,2026-05-29,Scheduled service,1.8
+WO-00285,TOW-05,Tow Tractor,Corrective,,2026-05-30,Tyres and brakes,1.8
+WO-00286,TOW-01,Tow Tractor,Preventive,2026-05-30,2026-05-30,Scheduled service,3.3
+WO-00287,TOW-02,Tow Tractor,Corrective,,2026-05-30,Electrical,1.3
+WO-00288,BEL-01,Belt Loader,Corrective,,2026-05-31,Tyres and brakes,4.4
+WO-00289,PUS-01,Pushback Tug,Corrective,,2026-06-02,Engine,14.4
+WO-00290,AIR-02,Air Conditioning Unit,Preventive,2026-06-02,2026-06-02,Scheduled service,2.5
+WO-00291,BEL-06,Belt Loader,Preventive,2026-06-02,2026-06-02,Scheduled service,2.4
+WO-00292,PUS-04,Pushback Tug,Preventive,2026-06-03,2026-06-03,Scheduled service,2.2
+WO-00293,PUS-05,Pushback Tug,Preventive,2026-06-04,2026-06-04,Scheduled service,2.6
+WO-00294,AIR-01,Air Conditioning Unit,Preventive,2026-06-04,2026-06-04,Scheduled service,1.4
+WO-00295,PUS-02,Pushback Tug,Preventive,2026-06-05,2026-06-05,Scheduled service,2.5
+WO-00296,PUS-03,Pushback Tug,Preventive,2026-06-08,2026-06-08,Scheduled service,1.5
+WO-00297,BEL-07,Belt Loader,Preventive,2026-06-09,2026-06-09,Scheduled service,2.8
+WO-00298,BEL-04,Belt Loader,Preventive,2026-06-10,2026-06-10,Scheduled service,2.7
+WO-00299,GRO-01,Ground Power Unit,Corrective,,2026-06-10,Body and structure,2.8
+WO-00300,BEL-02,Belt Loader,Corrective,,2026-06-11,Electrical,4.4
+WO-00301,GRO-04,Ground Power Unit,Corrective,,2026-06-11,Electrical,4.1
+WO-00302,BEL-05,Belt Loader,Preventive,2026-06-12,2026-06-12,Scheduled service,2.5
+WO-00303,AIR-01,Air Conditioning Unit,Corrective,,2026-06-12,Hydraulic,7.0
+WO-00304,BEL-08,Belt Loader,Preventive,2026-06-12,2026-06-12,Scheduled service,2.1
+WO-00305,GRO-01,Ground Power Unit,Corrective,,2026-06-13,Body and structure,5.6
+WO-00306,TOW-07,Tow Tractor,Preventive,2026-06-13,2026-06-13,Scheduled service,2.6
+WO-00307,GRO-01,Ground Power Unit,Preventive,2026-06-02,2026-06-14,Scheduled service,3.1
+WO-00308,BEL-02,Belt Loader,Preventive,2026-06-14,2026-06-14,Scheduled service,2.0
+WO-00309,GRO-04,Ground Power Unit,Preventive,2026-06-14,2026-06-14,Scheduled service,2.2
+WO-00310,TOW-06,Tow Tractor,Preventive,2026-06-15,2026-06-15,Scheduled service,2.2
+WO-00311,BEL-10,Belt Loader,Preventive,2026-06-15,2026-06-15,Scheduled service,2.3
+WO-00312,BEL-02,Belt Loader,Corrective,,2026-06-16,Electrical,1.0
+WO-00313,GRO-02,Ground Power Unit,Preventive,2026-06-16,2026-06-16,Scheduled service,2.8
+WO-00314,GRO-03,Ground Power Unit,Preventive,2026-06-16,2026-06-16,Scheduled service,1.9
+WO-00315,TOW-05,Tow Tractor,Preventive,2026-06-16,2026-06-16,Scheduled service,2.4
+WO-00316,GRO-05,Ground Power Unit,Preventive,2026-06-12,2026-06-17,Scheduled service,2.4
+WO-00317,BEL-03,Belt Loader,Preventive,2026-06-15,2026-06-18,Scheduled service,2.0
+WO-00318,BEL-02,Belt Loader,Corrective,,2026-06-18,Engine,1.8
+WO-00319,TOW-08,Tow Tractor,Preventive,2026-06-18,2026-06-18,Scheduled service,2.8
+WO-00320,TOW-02,Tow Tractor,Preventive,2026-06-19,2026-06-19,Scheduled service,2.9
+WO-00321,BEL-08,Belt Loader,Corrective,,2026-06-20,Body and structure,2.9
+WO-00322,AIR-04,Air Conditioning Unit,Preventive,2026-06-11,2026-06-21,Scheduled service,1.7
+WO-00323,GRO-04,Ground Power Unit,Corrective,,2026-06-23,Body and structure,10.1
+WO-00324,TOW-03,Tow Tractor,Preventive,2026-06-24,2026-06-24,Scheduled service,2.4
+WO-00325,BEL-09,Belt Loader,Corrective,,2026-06-24,Electrical,2.5
+WO-00326,GRO-06,Ground Power Unit,Preventive,2026-06-24,2026-06-24,Scheduled service,3.1
+WO-00327,PUS-01,Pushback Tug,Preventive,2026-06-25,2026-06-25,Scheduled service,3.2
+WO-00328,BEL-09,Belt Loader,Preventive,2026-06-22,2026-06-25,Scheduled service,3.3
+WO-00329,TOW-04,Tow Tractor,Preventive,2026-06-26,2026-06-26,Scheduled service,3.5
+WO-00330,BEL-01,Belt Loader,Preventive,2026-06-27,2026-06-27,Scheduled service,2.3
+WO-00331,AIR-03,Air Conditioning Unit,Preventive,2026-06-28,2026-06-28,Scheduled service,2.1
+WO-00332,TOW-01,Tow Tractor,Preventive,2026-06-29,2026-06-29,Scheduled service,2.2
+WO-00333,PUS-04,Pushback Tug,Corrective,,2026-07-01,Hydraulic,11.2
+WO-00334,TOW-01,Tow Tractor,Corrective,,2026-07-01,Hydraulic,3.0
+WO-00335,AIR-02,Air Conditioning Unit,Preventive,2026-07-02,2026-07-02,Scheduled service,3.3
+WO-00336,BEL-06,Belt Loader,Preventive,2026-07-02,2026-07-02,Scheduled service,2.5
+WO-00337,GRO-01,Ground Power Unit,Preventive,2026-07-02,2026-07-02,Scheduled service,2.1
+WO-00338,PUS-04,Pushback Tug,Preventive,2026-07-03,2026-07-03,Scheduled service,1.8
+WO-00339,GRO-05,Ground Power Unit,Corrective,,2026-07-04,Hydraulic,14.5
+WO-00340,AIR-01,Air Conditioning Unit,Preventive,2026-07-04,2026-07-04,Scheduled service,3.2
+WO-00341,GRO-04,Ground Power Unit,Corrective,,2026-07-05,Tyres and brakes,4.1
+WO-00342,PUS-02,Pushback Tug,Preventive,2026-07-05,2026-07-05,Scheduled service,1.8
+WO-00343,GRO-06,Ground Power Unit,Corrective,,2026-07-06,Body and structure,11.9
+WO-00344,PUS-03,Pushback Tug,Preventive,2026-07-08,2026-07-08,Scheduled service,2.6
+WO-00345,BEL-07,Belt Loader,Preventive,2026-07-09,2026-07-09,Scheduled service,2.3
+WO-00346,BEL-04,Belt Loader,Preventive,2026-07-10,2026-07-10,Scheduled service,2.6
+WO-00347,PUS-05,Pushback Tug,Preventive,2026-07-04,2026-07-11,Scheduled service,2.3
+WO-00348,AIR-04,Air Conditioning Unit,Preventive,2026-07-11,2026-07-11,Scheduled service,2.7
+WO-00349,BEL-05,Belt Loader,Preventive,2026-07-12,2026-07-12,Scheduled service,2.4
+WO-00350,BEL-08,Belt Loader,Preventive,2026-07-12,2026-07-12,Scheduled service,2.2
+WO-00351,TOW-07,Tow Tractor,Preventive,2026-07-13,2026-07-13,Scheduled service,2.5
+WO-00352,GRO-04,Ground Power Unit,Preventive,2026-07-14,2026-07-14,Scheduled service,2.3
+WO-00353,BEL-02,Belt Loader,Preventive,2026-07-14,2026-07-14,Scheduled service,2.4
+WO-00354,BEL-10,Belt Loader,Preventive,2026-07-15,2026-07-15,Scheduled service,1.7
+WO-00355,BEL-03,Belt Loader,Preventive,2026-07-15,2026-07-15,Scheduled service,2.8
+WO-00356,TOW-06,Tow Tractor,Preventive,2026-07-15,2026-07-15,Scheduled service,1.3
+WO-00357,BEL-07,Belt Loader,Corrective,,2026-07-16,Electrical,1.8
+WO-00358,GRO-03,Ground Power Unit,Preventive,2026-07-16,2026-07-16,Scheduled service,2.0
+WO-00359,TOW-05,Tow Tractor,Preventive,2026-07-16,2026-07-16,Scheduled service,2.3
+WO-00360,GRO-02,Ground Power Unit,Preventive,2026-07-16,2026-07-16,Scheduled service,2.6
+WO-00361,BEL-09,Belt Loader,Corrective,,2026-07-17,Hydraulic,2.7
+WO-00362,BEL-09,Belt Loader,Corrective,,2026-07-17,Electrical,3.8
+WO-00363,TOW-07,Tow Tractor,Corrective,,2026-07-17,Controls and sensors,2.2
+WO-00364,BEL-01,Belt Loader,Corrective,,2026-07-17,Electrical,1.6
+WO-00365,AIR-04,Air Conditioning Unit,Corrective,,2026-07-18,Electrical,5.5
+WO-00366,BEL-07,Belt Loader,Corrective,,2026-07-18,Electrical,2.5
+WO-00367,TOW-08,Tow Tractor,Preventive,2026-07-18,2026-07-18,Scheduled service,2.6
+WO-00368,TOW-02,Tow Tractor,Preventive,2026-07-19,2026-07-19,Scheduled service,3.2
+WO-00369,GRO-05,Ground Power Unit,Preventive,2026-07-12,2026-07-20,Scheduled service,2.6
+WO-00370,BEL-09,Belt Loader,Preventive,2026-07-22,2026-07-22,Scheduled service,3.0
+WO-00371,BEL-09,Belt Loader,Corrective,,2026-07-22,Engine,7.3
+WO-00372,PUS-05,Pushback Tug,Corrective,,2026-07-23,Hydraulic,4.6
+WO-00373,TOW-03,Tow Tractor,Preventive,2026-07-24,2026-07-24,Scheduled service,3.0
+WO-00374,GRO-06,Ground Power Unit,Preventive,2026-07-24,2026-07-24,Scheduled service,2.7
+WO-00375,BEL-06,Belt Loader,Corrective,,2026-07-25,Controls and sensors,2.6
+WO-00376,BEL-06,Belt Loader,Corrective,,2026-07-25,Hydraulic,2.8
+WO-00377,PUS-01,Pushback Tug,Preventive,2026-07-25,2026-07-25,Scheduled service,2.0
+WO-00378,TOW-04,Tow Tractor,Preventive,2026-07-26,2026-07-26,Scheduled service,2.6
+WO-00379,BEL-06,Belt Loader,Corrective,,2026-07-27,Hydraulic,3.1
+WO-00380,GRO-03,Ground Power Unit,Corrective,,2026-07-27,Electrical,5.8
+WO-00381,BEL-01,Belt Loader,Preventive,2026-07-27,2026-07-27,Scheduled service,2.8
+WO-00382,AIR-03,Air Conditioning Unit,Preventive,2026-07-28,2026-07-28,Scheduled service,2.5
+WO-00383,TOW-02,Tow Tractor,Corrective,,2026-07-29,Electrical,5.0
+WO-00384,TOW-02,Tow Tractor,Corrective,,2026-07-30,Controls and sensors,2.9
+WO-00385,BEL-09,Belt Loader,Corrective,,2026-07-31,Electrical,1.1
+WO-00386,BEL-01,Belt Loader,Corrective,,2026-07-31,Electrical,9.9
+WO-00387,TOW-05,Tow Tractor,Corrective,,2026-07-31,Engine,3.8
+WO-00388,AIR-02,Air Conditioning Unit,Preventive,2026-08-01,2026-08-01,Scheduled service,2.4
+WO-00389,GRO-01,Ground Power Unit,Preventive,2026-08-01,2026-08-01,Scheduled service,2.0
+WO-00390,BEL-08,Belt Loader,Corrective,,2026-08-01,Electrical,2.7
+WO-00391,TOW-01,Tow Tractor,Preventive,2026-07-29,2026-08-02,Scheduled service,2.5
+WO-00392,PUS-04,Pushback Tug,Preventive,2026-08-02,2026-08-02,Scheduled service,2.1
+WO-00393,AIR-01,Air Conditioning Unit,Preventive,2026-08-03,2026-08-03,Scheduled service,3.1
+WO-00394,BEL-01,Belt Loader,Corrective,,2026-08-03,Tyres and brakes,2.8
+WO-00395,PUS-05,Pushback Tug,Preventive,2026-08-03,2026-08-03,Scheduled service,2.4
+WO-00396,GRO-01,Ground Power Unit,Corrective,,2026-08-03,Electrical,7.7
+WO-00397,PUS-02,Pushback Tug,Preventive,2026-08-04,2026-08-04,Scheduled service,1.6
+WO-00398,GRO-06,Ground Power Unit,Corrective,,2026-08-04,Engine,12.0
+WO-00399,BEL-06,Belt Loader,Corrective,,2026-08-05,Engine,3.4
+WO-00400,TOW-08,Tow Tractor,Corrective,,2026-08-07,Body and structure,7.9
+WO-00401,BEL-03,Belt Loader,Corrective,,2026-08-07,Engine,3.0
+WO-00402,BEL-07,Belt Loader,Preventive,2026-08-08,2026-08-08,Scheduled service,3.2
+WO-00403,BEL-04,Belt Loader,Preventive,2026-08-09,2026-08-09,Scheduled service,1.9
+WO-00404,GRO-01,Ground Power Unit,Corrective,,2026-08-10,Electrical,5.2
+WO-00405,AIR-04,Air Conditioning Unit,Preventive,2026-08-10,2026-08-10,Scheduled service,2.6
+WO-00406,BEL-01,Belt Loader,Corrective,,2026-08-11,Hydraulic,5.6
+WO-00407,GRO-05,Ground Power Unit,Preventive,2026-08-11,2026-08-11,Scheduled service,2.0
+WO-00408,BEL-05,Belt Loader,Preventive,2026-08-11,2026-08-11,Scheduled service,2.6
+WO-00409,TOW-07,Tow Tractor,Preventive,2026-08-12,2026-08-12,Scheduled service,2.1
+WO-00410,PUS-03,Pushback Tug,Preventive,2026-08-07,2026-08-12,Scheduled service,3.2
+WO-00411,GRO-04,Ground Power Unit,Preventive,2026-08-13,2026-08-13,Scheduled service,1.9
+WO-00412,BEL-02,Belt Loader,Preventive,2026-08-13,2026-08-13,Scheduled service,2.4
+WO-00413,BEL-06,Belt Loader,Preventive,2026-08-01,2026-08-13,Scheduled service,3.1
+WO-00414,BEL-03,Belt Loader,Preventive,2026-08-14,2026-08-14,Scheduled service,3.1
+WO-00415,BEL-10,Belt Loader,Preventive,2026-08-14,2026-08-14,Scheduled service,2.1
+WO-00416,TOW-06,Tow Tractor,Preventive,2026-08-14,2026-08-14,Scheduled service,1.7
+WO-00417,TOW-05,Tow Tractor,Preventive,2026-08-15,2026-08-15,Scheduled service,1.6
+WO-00418,GRO-02,Ground Power Unit,Preventive,2026-08-15,2026-08-15,Scheduled service,2.3
+WO-00419,GRO-03,Ground Power Unit,Preventive,2026-08-15,2026-08-15,Scheduled service,1.8
+WO-00420,TOW-08,Tow Tractor,Preventive,2026-08-17,2026-08-17,Scheduled service,2.7
+WO-00421,BEL-03,Belt Loader,Corrective,,2026-08-17,Tyres and brakes,3.7
+WO-00422,GRO-01,Ground Power Unit,Corrective,,2026-08-17,Engine,2.4
+WO-00423,TOW-08,Tow Tractor,Corrective,,2026-08-17,Body and structure,9.0
+WO-00424,TOW-03,Tow Tractor,Corrective,,2026-08-18,Hydraulic,5.0
+WO-00425,TOW-02,Tow Tractor,Preventive,2026-08-18,2026-08-18,Scheduled service,2.9
+WO-00426,BEL-08,Belt Loader,Corrective,,2026-08-18,Hydraulic,12.2
+WO-00427,AIR-03,Air Conditioning Unit,Corrective,,2026-08-18,Body and structure,7.2
+WO-00428,GRO-02,Ground Power Unit,Corrective,,2026-08-19,Controls and sensors,4.2
+WO-00429,GRO-05,Ground Power Unit,Corrective,,2026-08-20,Tyres and brakes,12.5
+WO-00430,PUS-04,Pushback Tug,Corrective,,2026-08-21,Hydraulic,3.5
+WO-00431,BEL-09,Belt Loader,Preventive,2026-08-21,2026-08-21,Scheduled service,3.1
+WO-00432,TOW-05,Tow Tractor,Corrective,,2026-08-22,Engine,5.6
+WO-00433,BEL-03,Belt Loader,Corrective,,2026-08-22,Controls and sensors,2.9
+WO-00434,GRO-04,Ground Power Unit,Corrective,,2026-08-23,Electrical,5.9
+WO-00435,BEL-03,Belt Loader,Corrective,,2026-08-23,Controls and sensors,4.7
+WO-00436,GRO-06,Ground Power Unit,Preventive,2026-08-23,2026-08-23,Scheduled service,3.0
+WO-00437,TOW-03,Tow Tractor,Preventive,2026-08-23,2026-08-23,Scheduled service,2.5
+WO-00438,PUS-01,Pushback Tug,Preventive,2026-08-24,2026-08-24,Scheduled service,3.0
+WO-00439,BEL-08,Belt Loader,Preventive,2026-08-11,2026-08-24,Scheduled service,2.0
+WO-00440,AIR-02,Air Conditioning Unit,Corrective,,2026-08-24,Body and structure,3.4
+WO-00441,TOW-04,Tow Tractor,Preventive,2026-08-25,2026-08-25,Scheduled service,2.1
+WO-00442,BEL-07,Belt Loader,Corrective,,2026-08-26,Engine,3.5
+WO-00443,AIR-03,Air Conditioning Unit,Preventive,2026-08-27,2026-08-27,Scheduled service,2.6
+WO-00444,TOW-01,Tow Tractor,Preventive,2026-08-28,2026-08-28,Scheduled service,2.2
+WO-00445,GRO-05,Ground Power Unit,Corrective,,2026-08-30,Electrical,4.2
+WO-00446,BEL-01,Belt Loader,Corrective,,2026-08-30,Tyres and brakes,2.3
+WO-00447,GRO-01,Ground Power Unit,Preventive,2026-08-31,2026-08-31,Scheduled service,2.5
+WO-00448,AIR-02,Air Conditioning Unit,Preventive,2026-08-31,2026-08-31,Scheduled service,1.4
+WO-00449,PUS-04,Pushback Tug,Preventive,2026-09-01,2026-09-01,Scheduled service,2.9
+WO-00450,PUS-03,Pushback Tug,Corrective,,2026-09-01,Electrical,4.3
+WO-00451,BEL-01,Belt Loader,Preventive,2026-08-26,2026-09-01,Scheduled service,1.9
+WO-00452,PUS-05,Pushback Tug,Preventive,2026-09-02,2026-09-02,Scheduled service,2.5
+WO-00453,AIR-01,Air Conditioning Unit,Preventive,2026-09-02,2026-09-02,Scheduled service,2.9
+WO-00454,GRO-05,Ground Power Unit,Corrective,,2026-09-02,Body and structure,3.1
+WO-00455,TOW-07,Tow Tractor,Corrective,,2026-09-03,Tyres and brakes,1.8
+WO-00456,PUS-02,Pushback Tug,Preventive,2026-09-03,2026-09-03,Scheduled service,3.1
+WO-00457,TOW-07,Tow Tractor,Corrective,,2026-09-04,Tyres and brakes,3.1
+WO-00458,BEL-06,Belt Loader,Preventive,2026-08-31,2026-09-04,Scheduled service,2.8
+WO-00459,BEL-03,Belt Loader,Corrective,,2026-09-06,Body and structure,3.1
+WO-00460,PUS-03,Pushback Tug,Preventive,2026-09-06,2026-09-06,Scheduled service,1.5
+WO-00461,GRO-05,Ground Power Unit,Corrective,,2026-09-07,Controls and sensors,6.2
+WO-00462,BEL-07,Belt Loader,Preventive,2026-09-07,2026-09-07,Scheduled service,3.2
+WO-00463,BEL-04,Belt Loader,Preventive,2026-09-08,2026-09-08,Scheduled service,3.2
+WO-00464,AIR-01,Air Conditioning Unit,Corrective,,2026-09-10,Hydraulic,8.8
+WO-00465,BEL-05,Belt Loader,Corrective,,2026-09-10,Electrical,2.2
+WO-00466,GRO-05,Ground Power Unit,Preventive,2026-09-10,2026-09-10,Scheduled service,2.6
+WO-00467,GRO-04,Ground Power Unit,Corrective,,2026-09-11,Electrical,6.9
+WO-00468,TOW-07,Tow Tractor,Preventive,2026-09-11,2026-09-11,Scheduled service,1.8
+WO-00469,BEL-02,Belt Loader,Preventive,2026-09-12,2026-09-12,Scheduled service,2.5
+WO-00470,GRO-01,Ground Power Unit,Corrective,,2026-09-12,Hydraulic,3.6
+WO-00471,BEL-03,Belt Loader,Preventive,2026-09-13,2026-09-13,Scheduled service,2.9
+WO-00472,BEL-08,Belt Loader,Preventive,2026-09-10,2026-09-13,Scheduled service,2.4
+WO-00473,TOW-06,Tow Tractor,Preventive,2026-09-13,2026-09-13,Scheduled service,2.6
+WO-00474,BEL-10,Belt Loader,Preventive,2026-09-13,2026-09-13,Scheduled service,3.4
+WO-00475,GRO-02,Ground Power Unit,Preventive,2026-09-14,2026-09-14,Scheduled service,2.2
+WO-00476,BEL-08,Belt Loader,Corrective,,2026-09-14,Controls and sensors,3.4
+WO-00477,GRO-03,Ground Power Unit,Preventive,2026-09-14,2026-09-14,Scheduled service,2.4
+WO-00478,TOW-05,Tow Tractor,Preventive,2026-09-14,2026-09-14,Scheduled service,1.5
+WO-00479,GRO-04,Ground Power Unit,Corrective,,2026-09-16,Engine,3.3
+WO-00480,TOW-08,Tow Tractor,Preventive,2026-09-16,2026-09-16,Scheduled service,1.9
+WO-00481,BEL-10,Belt Loader,Corrective,,2026-09-16,Electrical,7.9
+WO-00482,GRO-04,Ground Power Unit,Preventive,2026-09-12,2026-09-16,Scheduled service,2.6
+WO-00483,BEL-07,Belt Loader,Corrective,,2026-09-17,Engine,1.0
+WO-00484,TOW-05,Tow Tractor,Corrective,,2026-09-17,Body and structure,9.0
+WO-00485,BEL-09,Belt Loader,Corrective,,2026-09-17,Engine,2.1
+WO-00486,TOW-02,Tow Tractor,Preventive,2026-09-17,2026-09-17,Scheduled service,3.7
+WO-00487,BEL-09,Belt Loader,Preventive,2026-09-20,2026-09-20,Scheduled service,2.8
+WO-00488,BEL-05,Belt Loader,Preventive,2026-09-10,2026-09-20,Scheduled service,1.9
+WO-00489,GRO-02,Ground Power Unit,Corrective,,2026-09-21,Hydraulic,4.5
+WO-00490,BEL-09,Belt Loader,Corrective,,2026-09-21,Hydraulic,5.7
+WO-00491,TOW-03,Tow Tractor,Preventive,2026-09-22,2026-09-22,Scheduled service,2.5
+WO-00492,AIR-04,Air Conditioning Unit,Preventive,2026-09-09,2026-09-22,Scheduled service,3.2
+WO-00493,PUS-01,Pushback Tug,Preventive,2026-09-23,2026-09-23,Scheduled service,2.9
+WO-00494,AIR-03,Air Conditioning Unit,Corrective,,2026-09-24,Electrical,5.0
+WO-00495,TOW-04,Tow Tractor,Preventive,2026-09-24,2026-09-24,Scheduled service,2.5
+WO-00496,BEL-01,Belt Loader,Preventive,2026-09-25,2026-09-25,Scheduled service,2.6
+WO-00497,BEL-05,Belt Loader,Corrective,,2026-09-26,Body and structure,1.6
+WO-00498,AIR-03,Air Conditioning Unit,Preventive,2026-09-26,2026-09-26,Scheduled service,2.6
+WO-00499,TOW-01,Tow Tractor,Preventive,2026-09-27,2026-09-27,Scheduled service,2.2
+WO-00500,GRO-06,Ground Power Unit,Preventive,2026-09-22,2026-09-27,Scheduled service,2.3
+WO-00501,GRO-01,Ground Power Unit,Corrective,,2026-09-28,Electrical,3.2
+WO-00502,PUS-02,Pushback Tug,Corrective,,2026-09-29,Tyres and brakes,3.9
+WO-00503,AIR-02,Air Conditioning Unit,Preventive,2026-09-30,2026-09-30,Scheduled service,2.9
+WO-00504,GRO-02,Ground Power Unit,Corrective,,2026-09-30,Body and structure,7.6
+WO-00505,GRO-01,Ground Power Unit,Preventive,2026-09-30,2026-09-30,Scheduled service,2.2
+WO-00506,BEL-06,Belt Loader,Preventive,2026-09-30,2026-09-30,Scheduled service,2.5
+WO-00507,PUS-04,Pushback Tug,Preventive,2026-10-01,2026-10-01,Scheduled service,2.3
+WO-00508,AIR-01,Air Conditioning Unit,Preventive,2026-10-02,2026-10-02,Scheduled service,2.8
+WO-00509,BEL-05,Belt Loader,Corrective,,2026-10-02,Hydraulic,4.0
+WO-00510,PUS-02,Pushback Tug,Preventive,2026-10-03,2026-10-03,Scheduled service,1.4
+WO-00511,BEL-04,Belt Loader,Corrective,,2026-10-05,Hydraulic,4.7
+WO-00512,BEL-07,Belt Loader,Preventive,2026-10-07,2026-10-07,Scheduled service,2.7
+WO-00513,BEL-08,Belt Loader,Corrective,,2026-10-08,Tyres and brakes,3.1
+WO-00514,BEL-04,Belt Loader,Preventive,2026-10-08,2026-10-08,Scheduled service,2.7
+WO-00515,GRO-02,Ground Power Unit,Corrective,,2026-10-09,Hydraulic,5.6
+WO-00516,AIR-04,Air Conditioning Unit,Preventive,2026-10-09,2026-10-09,Scheduled service,1.1
+WO-00517,BEL-09,Belt Loader,Corrective,,2026-10-09,Tyres and brakes,2.9
+WO-00518,BEL-08,Belt Loader,Preventive,2026-10-10,2026-10-10,Scheduled service,3.7
+WO-00519,BEL-07,Belt Loader,Corrective,,2026-10-10,Engine,3.1
+WO-00520,PUS-05,Pushback Tug,Preventive,2026-10-02,2026-10-11,Scheduled service,4.0
+WO-00521,TOW-07,Tow Tractor,Preventive,2026-10-11,2026-10-11,Scheduled service,3.1
+WO-00522,BEL-04,Belt Loader,Corrective,,2026-10-11,Hydraulic,3.0
+WO-00523,BEL-02,Belt Loader,Preventive,2026-10-12,2026-10-12,Scheduled service,2.0
+WO-00524,GRO-05,Ground Power Unit,Preventive,2026-10-10,2026-10-13,Scheduled service,3.4
+WO-00525,BEL-10,Belt Loader,Preventive,2026-10-13,2026-10-13,Scheduled service,2.3
+WO-00526,TOW-06,Tow Tractor,Preventive,2026-10-13,2026-10-13,Scheduled service,2.4
+WO-00527,BEL-03,Belt Loader,Preventive,2026-10-13,2026-10-13,Scheduled service,2.7
+WO-00528,PUS-03,Pushback Tug,Preventive,2026-10-06,2026-10-14,Scheduled service,2.4
+WO-00529,TOW-05,Tow Tractor,Preventive,2026-10-14,2026-10-14,Scheduled service,3.2
+WO-00530,GRO-02,Ground Power Unit,Preventive,2026-10-14,2026-10-14,Scheduled service,2.3
+WO-00531,BEL-05,Belt Loader,Corrective,,2026-10-15,Tyres and brakes,5.4
+WO-00532,TOW-08,Tow Tractor,Preventive,2026-10-16,2026-10-16,Scheduled service,2.6
+WO-00533,BEL-10,Belt Loader,Corrective,,2026-10-16,Electrical,1.9
+WO-00534,TOW-02,Tow Tractor,Preventive,2026-10-17,2026-10-17,Scheduled service,1.5
+WO-00535,BEL-09,Belt Loader,Preventive,2026-10-20,2026-10-20,Scheduled service,2.0
+WO-00536,BEL-05,Belt Loader,Preventive,2026-10-10,2026-10-20,Scheduled service,2.6
+WO-00537,AIR-04,Air Conditioning Unit,Corrective,,2026-10-21,Controls and sensors,10.8
+WO-00538,TOW-03,Tow Tractor,Preventive,2026-10-22,2026-10-22,Scheduled service,2.5
+WO-00539,GRO-03,Ground Power Unit,Preventive,2026-10-14,2026-10-22,Scheduled service,2.7
+WO-00540,AIR-04,Air Conditioning Unit,Corrective,,2026-10-22,Electrical,4.7
+WO-00541,GRO-06,Ground Power Unit,Preventive,2026-10-22,2026-10-22,Scheduled service,2.5
+WO-00542,BEL-03,Belt Loader,Corrective,,2026-10-22,Engine,2.8
+WO-00543,GRO-04,Ground Power Unit,Preventive,2026-10-12,2026-10-23,Scheduled service,2.6
+WO-00544,TOW-04,Tow Tractor,Preventive,2026-10-24,2026-10-24,Scheduled service,2.1
+WO-00545,BEL-03,Belt Loader,Corrective,,2026-10-25,Engine,3.9
+WO-00546,AIR-03,Air Conditioning Unit,Preventive,2026-10-26,2026-10-26,Scheduled service,2.4
+WO-00547,TOW-01,Tow Tractor,Preventive,2026-10-27,2026-10-27,Scheduled service,2.8
+WO-00548,GRO-02,Ground Power Unit,Corrective,,2026-10-28,Body and structure,5.2
+WO-00549,AIR-02,Air Conditioning Unit,Preventive,2026-10-30,2026-10-30,Scheduled service,2.6
+WO-00550,BEL-06,Belt Loader,Preventive,2026-10-30,2026-10-30,Scheduled service,2.9
+WO-00551,BEL-04,Belt Loader,Corrective,,2026-10-30,Tyres and brakes,1.1
+WO-00552,PUS-04,Pushback Tug,Corrective,,2026-10-30,Engine,4.9
+WO-00553,BEL-01,Belt Loader,Preventive,2026-10-25,2026-10-30,Scheduled service,2.4
+WO-00554,GRO-05,Ground Power Unit,Corrective,,2026-10-31,Electrical,2.5
+WO-00555,PUS-04,Pushback Tug,Preventive,2026-10-31,2026-10-31,Scheduled service,2.1
+WO-00556,AIR-01,Air Conditioning Unit,Preventive,2026-11-01,2026-11-01,Scheduled service,2.2
+WO-00557,PUS-05,Pushback Tug,Preventive,2026-11-01,2026-11-01,Scheduled service,2.7
+WO-00558,PUS-01,Pushback Tug,Corrective,,2026-11-01,Electrical,22.4
+WO-00559,AIR-04,Air Conditioning Unit,Corrective,,2026-11-01,Engine,6.8
+WO-00560,BEL-10,Belt Loader,Corrective,,2026-11-02,Electrical,1.5
+WO-00561,BEL-03,Belt Loader,Corrective,,2026-11-03,Body and structure,2.8
+WO-00562,GRO-05,Ground Power Unit,Corrective,,2026-11-04,Electrical,5.6
+WO-00563,PUS-01,Pushback Tug,Preventive,2026-10-23,2026-11-04,Scheduled service,2.1
+WO-00564,AIR-01,Air Conditioning Unit,Corrective,,2026-11-05,Electrical,4.7
+WO-00565,BEL-07,Belt Loader,Preventive,2026-11-06,2026-11-06,Scheduled service,2.6
+WO-00566,BEL-04,Belt Loader,Preventive,2026-11-07,2026-11-07,Scheduled service,1.4
+WO-00567,AIR-04,Air Conditioning Unit,Preventive,2026-11-08,2026-11-08,Scheduled service,2.4
+WO-00568,BEL-04,Belt Loader,Corrective,,2026-11-08,Electrical,2.9
+WO-00569,GRO-06,Ground Power Unit,Corrective,,2026-11-08,Tyres and brakes,4.3
+WO-00570,BEL-08,Belt Loader,Preventive,2026-11-09,2026-11-09,Scheduled service,3.2
+WO-00571,BEL-05,Belt Loader,Preventive,2026-11-09,2026-11-09,Scheduled service,2.3
+WO-00572,GRO-01,Ground Power Unit,Preventive,2026-10-30,2026-11-09,Scheduled service,2.4
+WO-00573,TOW-07,Tow Tractor,Preventive,2026-11-10,2026-11-10,Scheduled service,2.7
+WO-00574,AIR-03,Air Conditioning Unit,Corrective,,2026-11-11,Engine,5.3
+WO-00575,AIR-04,Air Conditioning Unit,Corrective,,2026-11-11,Engine,7.8
+WO-00576,GRO-04,Ground Power Unit,Preventive,2026-11-11,2026-11-11,Scheduled service,2.6
+WO-00577,BEL-02,Belt Loader,Preventive,2026-11-11,2026-11-11,Scheduled service,2.8
+WO-00578,BEL-03,Belt Loader,Preventive,2026-11-12,2026-11-12,Scheduled service,2.5
+WO-00579,BEL-10,Belt Loader,Preventive,2026-11-12,2026-11-12,Scheduled service,1.5
+WO-00580,TOW-06,Tow Tractor,Preventive,2026-11-12,2026-11-12,Scheduled service,2.6
+WO-00581,TOW-05,Tow Tractor,Preventive,2026-11-13,2026-11-13,Scheduled service,2.1
+WO-00582,PUS-02,Pushback Tug,Preventive,2026-11-02,2026-11-13,Scheduled service,3.5
+WO-00583,TOW-02,Tow Tractor,Corrective,,2026-11-13,Electrical,4.5
+WO-00584,GRO-03,Ground Power Unit,Preventive,2026-11-13,2026-11-13,Scheduled service,3.5
+WO-00585,GRO-02,Ground Power Unit,Preventive,2026-11-13,2026-11-13,Scheduled service,2.7
+WO-00586,GRO-03,Ground Power Unit,Corrective,,2026-11-14,Tyres and brakes,8.2
+WO-00587,GRO-05,Ground Power Unit,Corrective,,2026-11-14,Engine,8.3
+WO-00588,TOW-01,Tow Tractor,Corrective,,2026-11-15,Hydraulic,4.5
+WO-00589,GRO-06,Ground Power Unit,Corrective,,2026-11-15,Electrical,8.2
+WO-00590,TOW-08,Tow Tractor,Preventive,2026-11-15,2026-11-15,Scheduled service,3.2
+WO-00591,PUS-03,Pushback Tug,Preventive,2026-11-05,2026-11-15,Scheduled service,2.3
+WO-00592,TOW-02,Tow Tractor,Preventive,2026-11-16,2026-11-16,Scheduled service,2.3
+WO-00593,TOW-02,Tow Tractor,Corrective,,2026-11-17,Electrical,3.7
+WO-00594,AIR-02,Air Conditioning Unit,Corrective,,2026-11-18,Body and structure,2.1
+WO-00595,BEL-09,Belt Loader,Preventive,2026-11-19,2026-11-19,Scheduled service,1.8
+WO-00596,TOW-04,Tow Tractor,Corrective,,2026-11-20,Engine,2.3
+WO-00597,GRO-05,Ground Power Unit,Preventive,2026-11-09,2026-11-20,Scheduled service,1.8
+WO-00598,GRO-06,Ground Power Unit,Preventive,2026-11-21,2026-11-21,Scheduled service,2.4
+WO-00599,TOW-03,Tow Tractor,Preventive,2026-11-21,2026-11-21,Scheduled service,2.2
+WO-00600,PUS-01,Pushback Tug,Preventive,2026-11-22,2026-11-22,Scheduled service,2.6
+WO-00601,TOW-04,Tow Tractor,Preventive,2026-11-23,2026-11-23,Scheduled service,1.5
+WO-00602,BEL-01,Belt Loader,Preventive,2026-11-24,2026-11-24,Scheduled service,1.9
+WO-00603,AIR-03,Air Conditioning Unit,Preventive,2026-11-25,2026-11-25,Scheduled service,1.6
+WO-00604,TOW-01,Tow Tractor,Preventive,2026-11-26,2026-11-26,Scheduled service,2.7
+WO-00605,PUS-03,Pushback Tug,Corrective,,2026-11-27,Body and structure,4.4
+WO-00606,BEL-06,Belt Loader,Corrective,,2026-11-28,Hydraulic,1.8
+WO-00607,GRO-01,Ground Power Unit,Corrective,,2026-11-29,Engine,4.2
+WO-00608,GRO-01,Ground Power Unit,Preventive,2026-11-29,2026-11-29,Scheduled service,2.3
+WO-00609,AIR-02,Air Conditioning Unit,Preventive,2026-11-29,2026-11-29,Scheduled service,2.5
+WO-00610,PUS-04,Pushback Tug,Preventive,2026-11-30,2026-11-30,Scheduled service,2.0
+WO-00611,AIR-01,Air Conditioning Unit,Preventive,2026-12-01,2026-12-01,Scheduled service,2.8
+WO-00612,PUS-05,Pushback Tug,Preventive,2026-12-01,2026-12-01,Scheduled service,2.8
+WO-00613,PUS-01,Pushback Tug,Corrective,,2026-12-02,Body and structure,5.2
+WO-00614,BEL-06,Belt Loader,Preventive,2026-11-29,2026-12-03,Scheduled service,2.9
+WO-00615,PUS-05,Pushback Tug,Corrective,,2026-12-04,Electrical,8.1
+WO-00616,PUS-03,Pushback Tug,Preventive,2026-12-05,2026-12-05,Scheduled service,3.1
+WO-00617,BEL-07,Belt Loader,Corrective,,2026-12-06,Hydraulic,5.4
+WO-00618,BEL-09,Belt Loader,Corrective,,2026-12-06,Hydraulic,0.9
+WO-00619,BEL-04,Belt Loader,Preventive,2026-12-07,2026-12-07,Scheduled service,2.5
+WO-00620,AIR-04,Air Conditioning Unit,Preventive,2026-12-08,2026-12-08,Scheduled service,2.5
+WO-00621,PUS-02,Pushback Tug,Preventive,2026-12-02,2026-12-08,Scheduled service,2.3
+WO-00622,BEL-05,Belt Loader,Preventive,2026-12-09,2026-12-09,Scheduled service,1.6
+WO-00623,BEL-08,Belt Loader,Preventive,2026-12-09,2026-12-09,Scheduled service,2.7
+WO-00624,PUS-01,Pushback Tug,Corrective,,2026-12-09,Body and structure,6.6
+WO-00625,GRO-05,Ground Power Unit,Preventive,2026-12-09,2026-12-09,Scheduled service,2.7
+WO-00626,TOW-06,Tow Tractor,Corrective,,2026-12-10,Engine,2.4
+WO-00627,TOW-07,Tow Tractor,Preventive,2026-12-10,2026-12-10,Scheduled service,1.9
+WO-00628,BEL-10,Belt Loader,Corrective,,2026-12-11,Electrical,2.9
+WO-00629,BEL-02,Belt Loader,Preventive,2026-12-11,2026-12-11,Scheduled service,2.8
+WO-00630,TOW-05,Tow Tractor,Corrective,,2026-12-11,Body and structure,7.8
+WO-00631,GRO-04,Ground Power Unit,Preventive,2026-12-11,2026-12-11,Scheduled service,3.1
+WO-00632,TOW-06,Tow Tractor,Preventive,2026-12-12,2026-12-12,Scheduled service,2.9
+WO-00633,BEL-03,Belt Loader,Preventive,2026-12-12,2026-12-12,Scheduled service,1.9
+WO-00634,BEL-10,Belt Loader,Preventive,2026-12-12,2026-12-12,Scheduled service,2.0
+WO-00635,BEL-07,Belt Loader,Preventive,2026-12-06,2026-12-12,Scheduled service,2.5
+WO-00636,GRO-02,Ground Power Unit,Preventive,2026-12-13,2026-12-13,Scheduled service,2.5
+WO-00637,GRO-03,Ground Power Unit,Preventive,2026-12-13,2026-12-13,Scheduled service,2.7
+WO-00638,TOW-05,Tow Tractor,Preventive,2026-12-13,2026-12-13,Scheduled service,1.0
+WO-00639,BEL-09,Belt Loader,Corrective,,2026-12-14,Electrical,3.0
+WO-00640,TOW-08,Tow Tractor,Preventive,2026-12-15,2026-12-15,Scheduled service,2.5
+WO-00641,GRO-05,Ground Power Unit,Corrective,,2026-12-15,Hydraulic,5.1
+WO-00642,BEL-03,Belt Loader,Corrective,,2026-12-16,Electrical,5.0
+WO-00643,TOW-02,Tow Tractor,Preventive,2026-12-16,2026-12-16,Scheduled service,3.2
+WO-00644,AIR-02,Air Conditioning Unit,Corrective,,2026-12-18,Hydraulic,5.3
+WO-00645,BEL-09,Belt Loader,Preventive,2026-12-19,2026-12-19,Scheduled service,3.2
+WO-00646,BEL-03,Belt Loader,Corrective,,2026-12-19,Engine,1.7
+WO-00647,GRO-06,Ground Power Unit,Preventive,2026-12-21,2026-12-21,Scheduled service,2.6
+WO-00648,TOW-03,Tow Tractor,Preventive,2026-12-21,2026-12-21,Scheduled service,2.1
+WO-00649,AIR-01,Air Conditioning Unit,Corrective,,2026-12-21,Hydraulic,8.9
+WO-00650,PUS-01,Pushback Tug,Preventive,2026-12-22,2026-12-22,Scheduled service,2.3
+WO-00651,BEL-09,Belt Loader,Corrective,,2026-12-22,Electrical,2.5
+WO-00652,TOW-04,Tow Tractor,Preventive,2026-12-23,2026-12-23,Scheduled service,2.3
+WO-00653,BEL-01,Belt Loader,Preventive,2026-12-24,2026-12-24,Scheduled service,2.7
+WO-00654,AIR-03,Air Conditioning Unit,Preventive,2026-12-25,2026-12-25,Scheduled service,2.9
+WO-00655,TOW-01,Tow Tractor,Preventive,2026-12-26,2026-12-26,Scheduled service,2.7
+WO-00656,TOW-04,Tow Tractor,Corrective,,2026-12-27,Hydraulic,4.5
+WO-00657,GRO-01,Ground Power Unit,Preventive,2026-12-29,2026-12-29,Scheduled service,2.7
+WO-00658,AIR-02,Air Conditioning Unit,Preventive,2026-12-29,2026-12-29,Scheduled service,2.9
+WO-00659,BEL-06,Belt Loader,Preventive,2026-12-29,2026-12-29,Scheduled service,3.1
+WO-00660,PUS-04,Pushback Tug,Preventive,2026-12-30,2026-12-30,Scheduled service,1.9
+WO-00661,AIR-01,Air Conditioning Unit,Preventive,2026-12-31,2026-12-31,Scheduled service,1.9
+WO-00662,PUS-05,Pushback Tug,Preventive,2026-12-31,2026-12-31,Scheduled service,2.9
