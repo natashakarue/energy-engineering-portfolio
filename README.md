@@ -6,10 +6,15 @@ This repository holds my engineering work: finished projects, tools I've built, 
 
 [LinkedIn](https://www.linkedin.com/in/natasha-karue-295451381)
 
+## Featured: tower vandalism on Kenya's grid
+
+In December 2026, 13 transmission towers were vandalised in under a week. I traced 77% of the 108-hour Rabai–Galu 132 kV outage to a second, already-weakened tower collapsing during repair. I then built a field toolkit: a weakened-tower protocol, a patrol checklist, a relay-to-tower patrol tool and a sensor pilot spec. [Read the study →](projects/09-tower-vandalism-resilience)
+
 ## Projects
 
 | # | Project | Tools | Status |
 |---|---------|-------|--------|
+| 09 | [**Transmission tower vandalism: cutting a 108-hour outage to hours**](projects/09-tower-vandalism-resilience) | Python, protection, sensors, field procedures | Completed (Dec 2026) |
 | 01 | [Fault detection and classification in underground transmission cables](projects/01-cable-fault-classification) | MATLAB, Simulink, machine learning | Completed (final-year project, 2026) |
 | 02 | [Substation operations and maintenance notes](projects/02-substation-maintenance-notes) | Protection, testing, permit-to-work | Completed (learning notes) |
 | 03 | [Ground support equipment maintenance analytics](projects/03-gse-maintenance-analytics) | Python, Excel, Power BI | Working version |
