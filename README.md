@@ -10,6 +10,8 @@ This repository holds my engineering work: finished projects, tools I've built, 
 
 In December 2026, 13 transmission towers were vandalised in under a week. I traced 77% of the 108-hour Rabai–Galu 132 kV outage to a second, already-weakened tower collapsing during repair. I then built a field toolkit: a weakened-tower protocol, a patrol checklist, a relay-to-tower patrol tool and a sensor pilot spec. [Read the study →](projects/09-tower-vandalism-resilience)
 
+![Outage timeline](projects/09-tower-vandalism-resilience/outputs/timeline.png)
+
 ## Projects
 
 | # | Project | Tools | Status |
@@ -23,6 +25,27 @@ In December 2026, 13 transmission towers were vandalised in under a week. I trac
 | 06 | [AutoCAD single-line diagram and layout for a rooftop PV system](projects/06-autocad-pv-single-line-diagram) | AutoCAD | In progress |
 | 07 | [Walk-through energy audit of a commercial building](projects/07-energy-audit-walkthrough) | Excel, Power BI | Planned |
 | 08 | [Load flow and short-circuit study on a test network](projects/08-load-flow-pandapower) | Python (pandapower) | Planned |
+
+## How the projects connect
+
+```mermaid
+flowchart LR
+    subgraph Grid["Power systems"]
+        P01["01 Cable fault<br/>classification"] --> P09["09 Tower vandalism<br/>field toolkit"]
+        P02["02 Substation<br/>notes"] --> P09
+        P08["08 Load flow<br/>study"]
+    end
+    subgraph Solar["Solar PV design"]
+        P04["04 Sizing<br/>(Python)"] --> P05["05 Simulation<br/>(PVsyst)"] --> P06["06 Drawings<br/>(AutoCAD)"]
+    end
+    subgraph Data["Maintenance and energy data"]
+        P03["03 GSE<br/>analytics"]
+        P07["07 Energy<br/>audit"]
+    end
+    P04 -. "sensor power" .-> P09
+    P04 -. "rooftop solar" .-> P07
+    style P09 fill:#dbeafe,stroke:#257de0
+```
 
 Projects 04, 05 and 06 belong together. One 100 kWp rooftop system is sized in Python, simulated in PVsyst and drawn in AutoCAD.
 
