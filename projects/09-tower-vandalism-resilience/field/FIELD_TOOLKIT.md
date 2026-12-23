@@ -8,6 +8,23 @@ Five tools a line maintenance team can use on the next incident. These are worki
 
 The Rabai–Galu outage in December 2026 lasted 108 hours. 83 of those hours came from a **second** tower that collapsed during reinforcement works, after it had already been found weakened. This protocol is about stopping that second collapse.
 
+```mermaid
+flowchart TD
+    S["Tower found damaged"] --> Z["Set exclusion zone<br/>1.5 × tower height"]
+    Z --> G{"Grade it<br/>(section 2)"}
+    G -- "A: critical" --> A1["Tell control centre<br/>Can the load move?"]
+    A1 --> A2["NO climbing<br/>Guys or ERS within 24 h"]
+    A2 --> A3["Replace members under<br/>method statement + permit"]
+    G -- "B: major" --> B1["Repair within 7 days<br/>Re-inspect every 48 h"]
+    G -- "C: minor" --> C1["Next planned maintenance"]
+    A3 --> N["Inspect 2 towers either side"]
+    B1 --> N
+    N --> L["Log, photos, police OB number"]
+    style A2 fill:#fde2e2,stroke:#dc3c3d
+    style B1 fill:#fde9df,stroke:#f18a59
+    style C1 fill:#fef3d6,stroke:#fbb315
+```
+
 | Step | Action | Why |
 |------|--------|-----|
 | 1 | Set an exclusion zone of at least **1.5 × tower height** around the tower. Nobody stands under it. | A tower with missing leg or main bracing members can fail without warning. |
@@ -22,6 +39,8 @@ The Rabai–Galu outage in December 2026 lasted 108 hours. 83 of those hours cam
 ## 2. Patrol checklist and severity grades
 
 Check every face of the tower, from the bottom panel up.
+
+![Tower severity grades](../outputs/tower_grades.png)
 
 | Component | What to look for |
 |-----------|------------------|
@@ -43,6 +62,8 @@ Check every face of the tower, from the bottom panel up.
 ## 3. From relay reading to patrol plan
 
 When a line trips, the distance relay at the substation records how far along the line the fault is. Use that number to cut the patrol from the whole line down to about a dozen towers.
+
+![Relay to patrol](../outputs/patrol_band.png)
 
 ```bash
 python patrol.py --distance 9.2 --line-km 40 --span 350
