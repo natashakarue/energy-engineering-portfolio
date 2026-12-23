@@ -1,0 +1,10 @@
+load,voll,ens_mwh,cost_usd_m
+low (15 MW),low ($1.0/kWh),1626,1.63
+low (15 MW),mid ($3.0/kWh),1626,4.88
+low (15 MW),high ($5.0/kWh),1626,8.13
+mid (25 MW),low ($1.0/kWh),2709,2.71
+mid (25 MW),mid ($3.0/kWh),2709,8.13
+mid (25 MW),high ($5.0/kWh),2709,13.55
+high (35 MW),low ($1.0/kWh),3793,3.79
+high (35 MW),mid ($3.0/kWh),3793,11.38
+high (35 MW),high ($5.0/kWh),3793,18.96

@@ -1,0 +1,5 @@
+option,outage_hours_per_event,ens_mwh_per_year,max_annual_cost_usd_m
+Today (rebuild in place),108.4,5418,0.0
+Emergency restoration structures (ERS),36.0,1800,10.86
+Sensors + ERS (collapse caught early),12.0,600,14.46
+Second supply path (N-1),0.0,0,16.26
