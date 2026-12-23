@@ -159,12 +159,12 @@ if __name__ == "__main__":
     alarm = detect(tilt)
     print(f"\nMembers removed on day 40; sensor alarm on day {alarm}")
     fig, ax = plt.subplots(figsize=(8, 4))
-    ax.plot(days, tilt, color="#2f6f9f", label="Natural frequency (synthetic)")
+    ax.plot(days, tilt, color="#257de0", label="Natural frequency (synthetic)")
     ax.axvline(40, color="grey", ls="--", label="Bracing removed")
     if alarm is not None:
-        ax.plot(alarm, tilt[alarm], "o", ms=10, color="#d9822b", label=f"Alarm (day {alarm})")
+        ax.plot(alarm, tilt[alarm], "o", ms=10, color="#f47230", label=f"Alarm (day {alarm})")
     ax.set_xlabel("Day"); ax.set_ylabel("Frequency (Hz)")
-    ax.set_title("A weakened tower shows up days before it falls")
+    ax.set_title("Bracing removed on day 40, alarm on day 40 (simulated signal)")
     ax.legend(frameon=False); fig.tight_layout(); fig.savefig(OUT / "tilt_alarm.png", dpi=150)
 
     rk = risk_rank()
@@ -172,7 +172,7 @@ if __name__ == "__main__":
     print("\nTop 5 towers for sensors:\n" + rk.head(5).to_string(index=False))
 
     fig, ax = plt.subplots(figsize=(8, 4))
-    ax.barh(be.option[::-1], be.outage_hours_per_event[::-1], color="#2f6f9f")
+    ax.barh(be.option[::-1], be.outage_hours_per_event[::-1], color="#257de0")
     for y, h in enumerate(be.outage_hours_per_event[::-1]):
         ax.text(h + 1, y, f"{h:.0f} h", va="center")
     ax.set_xlabel("Hours without supply per event")

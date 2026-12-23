@@ -18,6 +18,8 @@ The worst case was the **Rabai–Galu 132 kV line**, which supplies the South Co
 | 21 Dec, 05:22 | Fully restored | **83** |
 | | **Total** | **108** |
 
+![Outage timeline](outputs/timeline.png)
+
 **Main finding: 77% of the outage came from the second collapse.** That tower was already known to be weak. The biggest loss came from how the repair was sequenced, not from the theft itself, and that's within the maintenance team's control.
 
 ## How much it cost
@@ -29,6 +31,8 @@ The load on this line and a value of lost load (VoLL) haven't been published, so
 | 15 MW | 1,626 MWh | $1.6m | $4.9m | $8.1m |
 | **25 MW** | **2,709 MWh** | $2.7m | **$8.1m** | $13.6m |
 | 35 MW | 3,793 MWh | $3.8m | $11.4m | $19.0m |
+
+![Cost heatmap](outputs/cost_heatmap.png)
 
 Even the lowest case is $1.6 million (US dollars) for one line in one week.
 
@@ -45,6 +49,17 @@ Middle case: 25 MW, $3/kWh, two events like this a year. The last column is the 
 
 ![Outage hours by option](outputs/options_hours.png)
 
+Why a radial line hurts: one feed means one failure takes out the whole area.
+
+```mermaid
+flowchart LR
+    R["Rabai 132 kV substation"] -->|"Rabai–Galu 132 kV<br/>single feed (radial)"| G["Galu substation"]
+    G --> L1["Likoni, Diani"]
+    G --> L2["Kwale, Msambweni, Lungalunga"]
+    X["Second source<br/>(to be studied)"] -. "N-1 path" .-> G
+    style X stroke-dasharray: 5 5
+```
+
 The 2024 national blackout shows why N-1 matters. On 6 September 2024, a single 220 kV trip at Suswa plus an HVDC trip removed 488 MW (27.3% of generation) and partly collapsed the grid. The Ministry's own list of fixes after that event included alternative evacuation lines. In the December 2026 Kiambu incident, supply moved to other lines, but capacity limits left some customers on low voltage. A second path only helps if it can carry the load.
 
 ## Recommendations
@@ -54,7 +69,27 @@ The 2024 national blackout shows why N-1 matters. On 6 September 2024, a single 
 3. **Within 6 months:** pilot vibration and lean sensors on the top 15 towers of radial lines, chosen with the risk ranking.
 4. **Planning:** study a second supply path for radial loads such as the South Coast.
 
+## From problem to fix
+
+```mermaid
+flowchart LR
+    A["Theft of bracing"] --> B["Tower weakened"]
+    B --> C["Collapse and line trip"]
+    C --> D["Long rebuild:<br/>108 h"]
+    B -. "Sensor alarm,<br/>same day" .-> E["Brace or bypass<br/>before repair"]
+    C -. "patrol.py,<br/>12 towers" .-> F["Fault found fast"]
+    F --> G["ERS up in<br/>about 36 h"]
+    style D fill:#fde2d6,stroke:#f47230
+    style E fill:#dbeafe,stroke:#257de0
+    style G fill:#dbeafe,stroke:#257de0
+```
+
 ## Field toolkit (ready to use)
+
+![Tower severity grades](outputs/tower_grades.png)
+
+![Relay to patrol](outputs/patrol_band.png)
+
 
 | Tool | File |
 |------|------|
@@ -70,6 +105,8 @@ Removing bracing makes a tower less stiff, so its natural vibration frequency dr
 
 ![Sensor alarm](outputs/tilt_alarm.png)
 
+![Top 15 towers](outputs/risk_top15.png)
+
 I used the same approach as my [cable fault classification project](../01-cable-fault-classification): turn a signal into features, learn what normal looks like, and flag what isn't. Each sensor is solar-powered. Using my [PV sizing method](../04-solar-pv-sizing-calculator), 12 Wh/day needs a 10 W panel and a 45 Wh battery.
 
 ## Where my experience comes in
@@ -82,13 +119,14 @@ I used the same approach as my [cable fault classification project](../01-cable-
 
 ```
 analysis.py        energy not served, break-even, sensor detection, risk ranking, sensor power
+visuals.py         all figures in outputs/
 patrol.py          field tool: relay fault distance -> towers to patrol, nearest first
 data/incidents.csv public incident log with a source for every row
 field/             field toolkit and inspection log template
 outputs/           tables and charts
 ```
 
-Run: `pip install numpy pandas matplotlib`, then `python analysis.py`.
+Run: `pip install numpy pandas matplotlib`, then `python analysis.py` and `python visuals.py`.
 
 ## Limits
 
