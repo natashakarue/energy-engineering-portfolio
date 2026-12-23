@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# MATLAB / Simulink
+*.asv
+*.autosave
+slprj/
+*.slxc
+*.mexw64
+
+# AutoCAD temporary and backup files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+plot.log
+
+# PVsyst temporary files
+*.~*
+
+# Office lock files
+~$*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
