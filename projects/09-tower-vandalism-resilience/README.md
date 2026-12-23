@@ -79,9 +79,9 @@ flowchart LR
     B -. "Sensor alarm,<br/>same day" .-> E["Brace or bypass<br/>before repair"]
     C -. "patrol.py,<br/>12 towers" .-> F["Fault found fast"]
     F --> G["ERS up in<br/>about 36 h"]
-    style D fill:#fde2d6,stroke:#f47230
-    style E fill:#dbeafe,stroke:#257de0
-    style G fill:#dbeafe,stroke:#257de0
+    style D fill:#fde2d6,stroke:#f47230,color:#191919
+    style E fill:#dbeafe,stroke:#257de0,color:#191919
+    style G fill:#dbeafe,stroke:#257de0,color:#191919
 ```
 
 ## Field toolkit (ready to use)
