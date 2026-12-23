@@ -20,9 +20,9 @@ flowchart TD
     A3 --> N["Inspect 2 towers either side"]
     B1 --> N
     N --> L["Log, photos, police OB number"]
-    style A2 fill:#fde2e2,stroke:#dc3c3d
-    style B1 fill:#fde9df,stroke:#f18a59
-    style C1 fill:#fef3d6,stroke:#fbb315
+    style A2 fill:#fde2e2,stroke:#dc3c3d,color:#191919
+    style B1 fill:#fde9df,stroke:#f18a59,color:#191919
+    style C1 fill:#fef3d6,stroke:#fbb315,color:#191919
 ```
 
 | Step | Action | Why |
